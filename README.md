@@ -1,16 +1,16 @@
-## Hi there 👋
+# bogey1301
 
-<!--
-**bogey1301/bogey1301** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Just tinkering with small things.  
+ゲームと、時々ちょっとしたツールづくり。
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+
+- **[モンハン火力効率シミュレーター](https://example.com)**
+  - モンスターハンターワイルズ向けのビルド比較・期待値計算ツール
+  - Build comparison and expected damage calculator for Monster Hunter Wilds
+
+## Links
+
+- **X (Twitter):** [@bogey1301](https://x.com/bogey1301)
