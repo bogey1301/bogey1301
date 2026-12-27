@@ -7,7 +7,7 @@ Just tinkering with small things.
 
 ## Tools
 
-- **[モンハン火力効率シミュレーター](https://mh-build-tuner.bogey1301.workers.dev/)**
+- **[モンハン火力効率シミュレーター](https://mh-build-tuner.bogey1301.com/)**
   - モンスターハンターワイルズ向けのビルド比較・期待値計算ツール
   - Build comparison and expected damage calculator for Monster Hunter Wilds
 
